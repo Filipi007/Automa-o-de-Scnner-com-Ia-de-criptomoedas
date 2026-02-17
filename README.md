@@ -24,12 +24,12 @@ Algoritmo de monitoramento em tempo real para o mercado de Futuros da Binance, u
 
 ### 🖥️ Varredura Global em Tempo Real
 Aqui o scanner processa centenas de moedas simultaneamente em busca de anomalias:
-> **[ [photo_4945046592830508064_w](https://github.com/user-attachments/assets/da544110-6ce0-46ce-aa9a-d62fa6175b4d)
+> **[ ![photo_4945046592830508064_w](https://github.com/user-attachments/assets/da544110-6ce0-46ce-aa9a-d62fa6175b4d)
 DO TERMINAL AQUI]**
 
 ### 📱 Entrega de Sinais via Telegram
 Alertas formatados com gestão de risco e links inteligentes:
-> **[ [photo_4945046592830508063_y](https://github.com/user-attachments/assets/b52e68a5-5625-4f4e-b80d-fa7bd9c7a744)
+> **[ ![photo_4945046592830508063_y](https://github.com/user-attachments/assets/b52e68a5-5625-4f4e-b80d-fa7bd9c7a744)
 ]**
 
 Abaixo está uma versão simplificada da estrutura do scanner. Esta versão demonstra a conexão com a API da Binance e a lógica de orquestração de mensagens, sem expor as chaves privadas ou a fórmula proprietária de análise de fluxo.
